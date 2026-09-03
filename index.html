@@ -127,7 +127,7 @@ function p(){const q=new URLSearchParams(location.search);return{prolific_pid:q.
 async function finish(){
  if(!difference.value.trim()||!missing.value.trim()){alert("Please answer both written feedback questions.");return}
  pages.forEach(x=>x.classList.add('hidden'));done.classList.remove('hidden');
- const data={...p(),duration_seconds:Math.round((Date.now()-started)/1000),duration:duration.value,intent:intent.value,classification:classify.value,decision:document.querySelector('input[name=decision]:checked').value,clarity:clarity.value,usefulness:useful.value,decision_help:decisionHelp.value,trust:trust.value,reuse:reuse.value,difference:difference.value.trim(),missing:missing.value.trim(),pay:pay.value,completed_at:new Date().toISOString(),prototype_version:"Prolific V1"};
+ const data={...p(),duration_seconds:Math.round((Date.now()-started)/1000),duration:duration.value,intent:intent.value,classification:classify.value,decision:document.querySelector('input[name=decision]:checked').value,clarity:clarity.value,usefulness:useful.value,decision_help:decisionHelp.value,trust:trust.value,reuse:reuse.value,difference:difference.value.trim(),missing:missing.value.trim(),pay:pay.value,completed_at:new Date().toISOString(),prototype_version:"Prolific V2"};
  try{
  if(
   !window.STUDY_CONFIG ||
